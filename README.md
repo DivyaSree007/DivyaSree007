@@ -1,16 +1,22 @@
-## Hi there 👋
+Hi, I'm DivyaSree! 👋
 
-<!--
-**DivyaSree007/DivyaSree007** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Student specializing in Artificial Intelligence and Machine Learning.
 
-Here are some ideas to get you started:
+About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🌱 Currently learning AI, Machine Learning and Data Structures.
+- 💻 Interested in building real-world projects.
+- 🚀 Working towards becoming an AI/ML Engineer.
+- 📚 Always eager to learn new technologies.
+
+Skills
+
+- Programming: Java, Python, C
+- Database: MySQL
+- Web: HTML
+- Core: Data Structures and Algorithms
+
+Connect with Me
+
+- LinkedIn: https://www.linkedin.com/in/divya-sree-05a9373b2/
+- GitHub: https://github.com/DivyaSree007
